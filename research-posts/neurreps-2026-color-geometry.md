@@ -1,6 +1,5 @@
 ---
 title: Language Organizes Color Geometry in Multilingual Encoders
-authors: Anna Brežģis
 venue: Symmetry and Geometry in Neural Representations (NeurReps) 2026
 date: 2026-12-01
 links: OpenReview | https://openreview.net/forum?id=TRufFt1C7Z
@@ -8,8 +7,11 @@ draft: false
 image: assets/img/research/neurreps-heatmap.svg
 hero: none
 css: ../css/rsa.css
+summary: Across six languages and five multilingual encoders, each of Berlin and Kay's (1969) eleven basic color terms is represented by the mean embedding of its corpus contexts, giving one representational dissimilarity matrix (RDM) for each of the 30 language–encoder pairs.
 blurb: Across six languages and five multilingual encoders, each of Berlin and Kay's (1969) eleven basic color terms is represented by the mean embedding of its corpus contexts, giving one representational dissimilarity matrix (RDM) for each of the 30 language–encoder pairs. RDMs of the same language correlate at a mean Spearman ρ = .495 across encoders, compared with ρ = .231 for different languages within the same encoder.
 ---
+
+<p class="research-note">✨ <mark class="hl">I’m presenting this work as a poster at NeurIPS 2026 in Sydney! Come find me at Poster Session II on Friday, December 11, from 5:00 to 6:00 pm, in Hall 4 of ICC Sydney.</mark> ✨</p>
 
 Across six languages and five multilingual encoders, each of Berlin and Kay's (1969) eleven basic color terms is represented by the mean embedding of its corpus contexts, giving one representational dissimilarity matrix (RDM) for each of the 30 language–encoder pairs. RDMs of the same language correlate at a mean Spearman ρ = .495 across encoders, compared with ρ = .231 for different languages within the same encoder.
 
