@@ -396,6 +396,16 @@ button.research-btn { line-height: inherit; }
   margin-top: 0.6rem;
 }
 
+/* A note at the top of an entry (e.g. an upcoming poster): highlighter-pen yellow. */
+.research-note mark.hl {
+  color: inherit;
+  background: linear-gradient(100deg, rgba(255, 221, 102, 0.1) 0%, rgba(255, 221, 102, 0.5) 1.5%, rgba(255, 228, 130, 0.4) 50%, rgba(255, 221, 102, 0.5) 98.5%, rgba(255, 221, 102, 0.1) 100%);
+  border-radius: 0.3em 0.15em;
+  padding: 0.08em 0.25em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
 .research-page-links {
   font-family: var(--sans);
   font-size: 0.85rem;

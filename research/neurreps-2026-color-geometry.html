@@ -19,13 +19,13 @@
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Anna Brežģis">
   <meta property="og:title" content="Language Organizes Color Geometry in Multilingual Encoders">
-  <meta property="og:description" content="Across six languages and five multilingual encoders, each of Berlin and Kay&#x27;s (1969) eleven basic color terms is represented by the mean embedding of its corpus contexts, giving one representational…">
+  <meta property="og:description" content="Across six languages and five multilingual encoders, each of Berlin and Kay&#x27;s (1969) eleven basic color terms is represented by the mean embedding of its corpus contexts, giving one representational dissimilarity matrix (RDM) for each of the 30 language–encoder pairs.">
   <meta property="og:url" content="https://brezgis.com/research/neurreps-2026-color-geometry.html">
   <meta property="og:image" content="https://brezgis.com/assets/img/research/neurreps-heatmap.svg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@annabrezgis">
   <meta name="twitter:title" content="Language Organizes Color Geometry in Multilingual Encoders">
-  <meta name="twitter:description" content="Across six languages and five multilingual encoders, each of Berlin and Kay&#x27;s (1969) eleven basic color terms is represented by the mean embedding of its corpus contexts, giving one representational…">
+  <meta name="twitter:description" content="Across six languages and five multilingual encoders, each of Berlin and Kay&#x27;s (1969) eleven basic color terms is represented by the mean embedding of its corpus contexts, giving one representational dissimilarity matrix (RDM) for each of the 30 language–encoder pairs.">
   <meta name="twitter:image" content="https://brezgis.com/assets/img/research/neurreps-heatmap.svg">
   <link rel="icon" type="image/png" href="../assets/icons/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,7 +34,7 @@
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/blog.css">
   <link rel="stylesheet" href="../css/research.css">
-  <link rel="stylesheet" href="../css/rsa.css?v=1794187704">
+  <link rel="stylesheet" href="../css/rsa.css?v=1795813696">
 </head>
 <body>
 
@@ -53,11 +53,12 @@
       <header class="post-header">
         <p class="post-date"></p>
         <h1 class="post-title">Language Organizes Color Geometry in Multilingual Encoders</h1>
-        <p class="research-page-authors"><strong>Anna Brežģis</strong></p>
         <p class="research-page-meta">Symmetry and Geometry in Neural Representations (NeurReps) 2026</p>
         <p class="research-page-links"><a href="https://openreview.net/forum?id=TRufFt1C7Z" target="_blank" rel="noopener">OpenReview &#8599;</a></p>
       </header>
       <div class="post-body">
+<p class="research-note">✨ <mark class="hl">I’m presenting this work as a poster at NeurIPS 2026 in Sydney! Come find me at Poster Session II on Friday, December 11, from 5:00 to 6:00 pm, in Hall 4 of ICC Sydney.</mark> ✨</p>
+
 <p>Across six languages and five multilingual encoders, each of Berlin and Kay&rsquo;s (1969) eleven basic color terms is represented by the mean embedding of its corpus contexts, giving one representational dissimilarity matrix (RDM) for each of the 30 language–encoder pairs. RDMs of the same language correlate at a mean Spearman ρ = .495 across encoders, compared with ρ = .231 for different languages within the same encoder.</p>
 <h2>Method</h2>
 <p>For each of the eleven basic color terms (black, blue, brown, gray, green, orange, pink, purple, red, white, yellow) in English, Russian, Spanish, Italian, Greek and Turkish, about 1,200 key-word-in-context lines are mined from <a href="https://data.statmt.org/cc-100/">CC-100</a>. Five multilingual encoders (mBERT, XLM-R base and large, mDeBERTa-v3 and mmBERT) each read every line, and one hidden layer at about two-thirds depth is kept. Each occurrence of a word is represented by the mean over its subword tokens, and a word&rsquo;s centroid is the mean of its occurrence vectors. Where a language has two words for blue, as Russian does with <em>синий</em> and <em>голубой</em>, the BLUE representation is the mean of the two. For each language–encoder cell, the pairwise cosine distances among the eleven centroids give an 11 × 11 RDM, and pairs of RDMs are compared by Spearman correlation.</p>
@@ -94,7 +95,7 @@
 <h2>Discussion</h2>
 <p>Across five encoders and six languages, the relational geometry of basic color terms behaves as a stable property of the language as used. It is nearly invariant to the sentences that instantiate it and largely invariant to the encoder that computes it, yet distinctive enough to identify its language from held-out data.</p>
 <p>These findings are exploratory. The encoders&rsquo; pretraining data overlap, so shared text may contribute to same-language stability, and nothing here shows the effect is specific to color. Testing other lexical domains, and comparing against human color-similarity judgments, is a natural next step.</p>
-<script src="../js/rsa.js?v=1794187704" defer></script>
+<script src="../js/rsa.js?v=1795813696" defer></script>
       </div>
     </div>
   </article>
