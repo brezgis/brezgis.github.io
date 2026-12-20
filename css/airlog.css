@@ -1,0 +1,46 @@
+/* Flight figure for "Chasing Coincidence": wifi latency chart + route map (js/airlog.js) */
+.post-body .airlog { margin: 2.25rem 0; }
+.airlog-panel {
+  position: relative;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1rem 0.75rem;
+  margin-bottom: 0.9rem;
+}
+.post-body .airlog .airlog-title {
+  font-family: var(--sans);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0;
+  line-height: 1.35;
+}
+.post-body .airlog .airlog-sub {
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  color: var(--text-soft);
+  margin: 0.15rem 0 0.6rem;
+  line-height: 1.4;
+}
+.airlog svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+.airlog svg text { font-family: var(--sans); font-size: 11.5px; fill: var(--text-soft); }
+.airlog svg text.al-strong { fill: var(--text); font-weight: 600; }
+.airlog svg text.al-faint { fill: var(--text-softer); font-size: 10.5px; }
+.airlog svg text.al-halo { paint-order: stroke; stroke: #fff; stroke-width: 3px; stroke-linejoin: round; }
+.post-body .airlog .airlog-legend {
+  display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem;
+  font-family: var(--sans); font-size: 0.78rem; color: var(--text-soft);
+  margin: 0.6rem 0 0; padding: 0; list-style: none;
+}
+.post-body .airlog .airlog-legend li { display: flex; align-items: center; gap: 0.45rem; margin: 0; }
+.airlog-legend svg { width: 30px; height: 10px; flex: none; }
+.airlog-tip {
+  position: absolute; z-index: 2; pointer-events: none;
+  background: #fff; border: 1px solid var(--border); border-radius: 6px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.10);
+  padding: 0.4rem 0.6rem;
+  font-family: var(--sans); font-size: 0.76rem; line-height: 1.45; color: var(--text-soft);
+  white-space: nowrap; visibility: hidden;
+}
+.airlog-tip b { color: var(--text); font-weight: 600; }

@@ -5,8 +5,16 @@
   <link href="https://brezgis.com/"/>
   <link href="https://brezgis.com/feed.xml" rel="self"/>
   <id>https://brezgis.com/</id>
-  <updated>2026-10-18T00:00:00Z</updated>
+  <updated>2026-12-20T00:00:00Z</updated>
   <author><name>Anna Brežģis</name></author>
+  <entry>
+    <title>Chasing Coincidence: a NeurIPS 2026 Retrospective</title>
+    <link href="https://brezgis.com/blog/chasing-coincidence.html"/>
+    <id>https://brezgis.com/blog/chasing-coincidence.html</id>
+    <published>2026-12-20T00:00:00Z</published>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>Statisticians study correlation and covariance. Computational and corpus linguists study co-occurrence, collocation, and colexification.</summary>
+  </entry>
   <entry>
     <title>What is Persistent Homology?</title>
     <link href="https://brezgis.com/blog/what-is-persistent-homology.html"/>

@@ -1,0 +1,11 @@
+/* "Chasing Coincidence" post */
+
+/* Hero: full column width, no height cap */
+.post-body .cc-hero { margin: 0 0 2rem; }
+.post-body .cc-hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  border-radius: 8px;
+}
