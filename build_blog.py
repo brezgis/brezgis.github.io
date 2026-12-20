@@ -37,14 +37,22 @@ FONTS = ('<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:'
 POST_TMPL = """<!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GKLF5RCLQJ"></script>
+  <!-- Google tag (gtag.js): only on the live site, so dev previews and
+       local screenshots don't count as visits -->
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){{dataLayer.push(arguments);}}
-    gtag('js', new Date());
-
-    gtag('config', 'G-GKLF5RCLQJ');
+    (function () {{
+      var h = location.hostname;
+      if (h === 'brezgis.com' || h === 'www.brezgis.com') {{
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () {{ dataLayer.push(arguments); }};
+        gtag('js', new Date());
+        gtag('config', 'G-GKLF5RCLQJ');
+        var ga = document.createElement('script');
+        ga.async = true;
+        ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-GKLF5RCLQJ';
+        document.head.appendChild(ga);
+      }}
+    }})();
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
