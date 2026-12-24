@@ -711,3 +711,36 @@ a.blog-card {
   font-style: italic;
   color: var(--text-soft);
 }
+
+/* --- Embedded videos: responsive 16:9 frame --- */
+.post-body .post-video { margin: 1.75rem 0; }
+.post-body .post-video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 8px;
+}
+
+/* Click-to-load YouTube thumbnails (js/yt-facade.js swaps in the player) */
+.post-body .yt-facade {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000 center / cover no-repeat;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+}
+.post-body .yt-facade svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 68px;
+  height: 48px;
+  transform: translate(-50%, -50%);
+}
+.post-body .yt-facade .yt-play-bg { fill: #212121; fill-opacity: 0.8; transition: fill 0.15s, fill-opacity 0.15s; }
+.post-body .yt-facade:hover .yt-play-bg,
+.post-body .yt-facade:focus-visible .yt-play-bg { fill: #f00; fill-opacity: 1; }
